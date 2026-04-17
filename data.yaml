@@ -1,0 +1,6 @@
+path: 'C:/Users/Pedroga/Desktop/IA_HACKATHON'
+train: 'train/images'
+val: 'valid/images' # <--- Ele vai procurar exatamente aqui
+
+nc: 3
+names: ['carboidrato', 'proteina', 'salada']
